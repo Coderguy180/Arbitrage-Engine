@@ -1,0 +1,5 @@
+build/
+data/*.csv
+.env
+*.pem
+.vscode/settings.json
